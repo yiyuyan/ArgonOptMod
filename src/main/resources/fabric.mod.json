@@ -11,7 +11,7 @@
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-      "cn.ksmcbrigade.rd_opt.ArgonOptMod"
+      "cn.ksmcbrigade.rd_example.ExampleMod"
 		]
 	},
 	"mixins": [

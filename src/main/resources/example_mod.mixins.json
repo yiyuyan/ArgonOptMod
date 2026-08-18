@@ -1,11 +1,10 @@
 {
   "required": true,
   "minVersion": "0.8",
-  "package": "cn.ksmcbrigade.rd_opt.mixin",
+  "package": "cn.ksmcbrigade.rd_example.mixin",
   "compatibilityLevel": "JAVA_8",
   "mixins": [
-    "LevelRendererMixin",
-    "RayCastMixin"
+    "RdMixin"
   ],
   "client": [
   ],
@@ -13,5 +12,5 @@
   ],
   "injectors": {
     "defaultRequire": 1
-	}
+  }
 }
